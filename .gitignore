@@ -1,0 +1,5 @@
+﻿__pycache__/
+.ipynb_checkpoints/
+/sample_data/MG_ADMIN_2018/
+/tests/
+*.zip

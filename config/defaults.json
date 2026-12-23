@@ -1,0 +1,28 @@
+{
+    "identification":{
+        "data_tags":"administrative boundaries-divisions, FEWS NET, {country}"
+    },
+  "metadata_info": {
+      "metadata_standard": "FEWS NET Administrative Boundary Metadata Standard v1.0"
+  },
+  "overview": {
+    "purpose": "This dataset supports FEWS NET mapping, reporting, and spatial analysis activities. Administrative boundary datasets are used to support food security monitoring, geographic reporting, historical analysis, and cartographic production.",
+    "abstract": "FEWS NET maintains current and historical national and subnational administrative boundaries for FEWS NET-monitored countries. These geospatial data resources identify the geographic boundaries of administrative divisions within a given country. FEWS NET monitors changes to administrative boundaries over time and uses these shapefiles to develop various FEWS NET mapping products, including acute food insecurity classification maps, livelihood zone maps, trade route activity maps, and market functioning maps.",
+    "dataset_limitations": "Administrative hierarchies and names may differ from other published sources due to source-date differences, boundary revisions, or FEWS NET standardization procedures."
+  },
+  "structure": {
+    "fnid_description": "FEWS NET assigns unique FEWS NET identification numbers (FNIDs) to new geographic units. Read more about FNIDs here: https://help.fews.net/fde/v3/fews-net-ids-fnids"
+  },
+  "usage": {
+    "custodian": "FEWS NET",
+    "technical_contact": "https://fews.net/about/contact"
+  },
+  "file_name_constructors": {
+      "title": "{country} Administrative Boundaries - {year}",
+      "dataset_id": "{CC}_ADMIN_{YYYY}"
+  },
+  "processing": {
+    "qa_qc_procedures": "Quality assurance procedures included:\n- Validation of administrative hierarchy relationships.\n- Verification of FNID assignments.\n- Review of administrative names and aliases.\n- Inspection of geometry validity.\n- Comparison against FEWS NET national boundary datasets.",
+      "geometry_updates": "Administrative boundaries were extended or clipped where necessary to align with the FEWS NET national boundary. These modifications were limited to boundary alignment and did not alter the administrative hierarchy."
+ }
+}

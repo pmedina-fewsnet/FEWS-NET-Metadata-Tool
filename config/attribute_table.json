@@ -1,0 +1,8 @@
+{
+      "FNID": "Unique FEWS NET geographic identifier assigned to each administrative unit.",
+      "EFF_YEAR": "Year in which the source organization most recently updated the administrative boundary dataset.",
+      "COUNTRY": "ISO 3166-1 alpha-2 country code.",
+      "ALIASES": "Alternate spellings or names associated with the administrative unit. Multiple aliases are separated by tildes (~).",
+      "ADMIN_placeholder_non_en": "[LANGUAGE] name of the administrative level [LEVEL] unit, where available.",
+       "ADMIN_placeholder_en": "[LANGUAGE] name of the administrative level [LEVEL] unit." 
+    }
